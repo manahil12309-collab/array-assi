@@ -1,0 +1,157 @@
+==
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=\, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // task 1
+    let a = ["pakistan", "india", "china", "europe", "turkey"]
+    document.write(a)
+    document.write("<br>")
+    // task 2
+    let b = ["pakistan", "india", "china", "europe", "turkey"]
+    document.write(b[0] + "  ")
+    document.write(b[4])
+    document.write("<br>")
+    // task 3
+    let c = ["apple", "mango", "banana"]
+    c.push("chico")
+    document.write(c);
+    document.write("<br>")
+    // task 4
+    let d = ["hasnain", "naeem", "bilal", "rafay"]
+    d.pop();
+    document.write(d)
+    document.write("<br>")
+    // task 5 
+    let e = ["sukkur", "multan", "hyderabad"]
+    e.unshift("London")
+    document.write(e);
+    document.write("<br>")
+    // task 6
+    let f = [25, 30, 60, 80]
+    for (let i = 0; i < f.length; i++) {
+      if (f[i] > 50) {
+        document.write(f[i])
+      }
+    }
+    document.write("<br>")
+    // task 7
+    let g = [5, 15, 25]
+    let newar = []
+    for (let i = 0; i < g.length; i++) {
+      newar.push(g[i] + 10)
+    }
+    document.write(newar)
+    document.write("<br>")
+    // task 8
+    let h = ["hello", 'jee', "mygodd"]
+    let i = ["kaluu", "mieww", 'te']
+    document.write(h + i);
+    document.write("<br>")
+    // task 9
+    let j = ["shampoo", "soup", "facewash", "mouisturizer", "serum"]
+    if (j.includes("serum")) {
+      document.write("value ha");
+    } else {
+      document.write('value nahi ha')
+    }
+    document.write("<br>")
+    // task 10 
+    let k = ["badsha", "Rane", "wazir"]
+    let firstarr = k[0]
+    let secarr = k[1]
+    document.write(firstarr)
+    document.write(secarr)
+    document.write("<br>")
+    // task 11/12
+    let l = {
+      name: "hasnain",
+      age: 15,
+      course: "web",
+    }
+    document.write(l.name + l["age"])
+    document.write("<br>")
+    // task 13
+    let books = {
+      title: "Muhabbat",
+      author: "jaun elia",
+      price: "Unlimited"
+    }
+    books.price = 5000
+    document.write(books.price)
+    document.write("<br>")
+    // task 14
+    let employ = {
+      name: "hasnian",
+      age: 15,
+      work: "web-developer"
+    }
+    employ.department = "IT"
+    document.write(JSON.stringify(employ))
+    document.write("<br>")
+    // task 15
+    let baba = {
+      name: "shahid",
+      age: "45",
+      job: "Dawlance-company"
+    }
+    delete baba.job;
+    document.write(JSON.stringify(baba))
+    document.write("<br>")
+    //  task 16
+    let bmw = {
+      model: "M-5 f90 ",
+      brand: "BMW ",
+      year: 2025
+    }
+    document.write(bmw.brand)
+    document.write(bmw.model)
+    document.write(bmw.year)
+    document.write("<br>")
+    // task 17
+    let ex = {
+      "full name": "Hasnain khan"
+    }
+    document.write(ex["full name"])
+    document.write("<br>")
+    // task 18
+    let students = [
+      { name: "Ali", age: 20 },
+      { name: "Sara", age: 22 }
+    ];
+    document.write(students[0].name + students[1].age)
+    document.write("<br>")
+    // task 19
+    let student = [
+      { name: "Ali", age: 20 },
+      { name: "Sara", age: 22 },
+    ];
+    student.push({ name: "Hasnain", age: 15 });
+    for (let i = 0; i < student.length; i++) {
+      document.write( student[i].name + student[i].age + "<br>");
+    }
+
+// task 20
+
+let boy = [
+    { name: "Ali", age: 20, grade: "A" },
+    { name: "Sara", age: 22, grade: "B" },
+    { name: "Hasnain", age: 15, grade: "A+" }
+];
+for (let i = 0; i < boy.length; i++) {
+    document.write("<b>Student " + (i+1) + ":</b><br>");
+    document.write("Name: " + boy[i].name + "<br>");
+    document.write("Age: " + boy[i].age + "<br>");
+    document.write("Grade: " + boy[i].grade + "<br>"); 
+}
+  </script>
+</body>
+
+</html>
